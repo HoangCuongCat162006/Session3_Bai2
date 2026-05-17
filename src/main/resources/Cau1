@@ -1,0 +1,75 @@
+Câu 1: Các thành phần của HTTP Request
+Request đề bài
+POST /api/sanpham HTTP/1.1
+Host: example.com
+Content-Type: application/json
+Authorization: Bearer abc123
+Content-Length: 48
+
+{"ten":"Laptop","gia":15000000,"tonkho":10}
+Phân tích các thành phần
+1. Method
+POST
+Ý nghĩa:
+Dùng để gửi dữ liệu lên server
+Thường dùng để thêm mới dữ liệu
+
+Ví dụ:
+
+Thêm sản phẩm
+Đăng ký tài khoản
+Tạo đơn hàng
+2. URL
+/api/sanpham
+Ý nghĩa:
+
+Đây là endpoint mà client gửi request đến.
+
+Trong ví dụ:
+
+/api/sanpham
+→ API dùng để quản lý sản phẩm.
+3. HTTP Version
+HTTP/1.1
+Ý nghĩa:
+
+Phiên bản giao thức HTTP đang sử dụng.
+
+4. Headers
+Header 1
+Host: example.com
+Ý nghĩa:
+
+Xác định domain của server.
+
+Header 2
+Content-Type: application/json
+Ý nghĩa:
+
+Cho server biết dữ liệu gửi lên đang ở định dạng JSON.
+
+Header 3
+Authorization: Bearer abc123
+Ý nghĩa:
+
+Dùng để xác thực người dùng hoặc token bảo mật.
+
+Bearer abc123
+→ token đăng nhập.
+Header 4
+Content-Length: 48
+Ý nghĩa:
+
+Kích thước dữ liệu body gửi lên server.
+
+5. Body
+{"ten":"Laptop","gia":15000000,"tonkho":10}
+Ý nghĩa:
+
+Dữ liệu thực tế được gửi lên server.
+
+Trong ví dụ:
+
+tên sản phẩm
+giá
+số lượng tồn kho

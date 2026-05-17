@@ -1,0 +1,17 @@
+Câu 3: Nếu GET sản phẩm không tồn tại thì trả về mã nào?
+
+Request:
+
+GET /api/sanpham/999
+
+Nếu sản phẩm không tồn tại:
+
+Mã trạng thái:
+404 Not Found
+Ý nghĩa:
+Server không tìm thấy tài nguyên được yêu cầu.
+
+Ví dụ:
+
+Không tồn tại sản phẩm id = 999
+Sai URL API

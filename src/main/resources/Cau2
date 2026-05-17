@@ -1,0 +1,57 @@
+Câu 2: Các thành phần của HTTP Response
+Response đề bài
+HTTP/1.1 201 Created
+Date: Mon, 10 Apr 2025 07:30:00 GMT
+Content-Type: application/json
+Location: /api/sanpham/101
+
+{"id":101,"ten":"Laptop","gia":15000000,"tonkho":10}
+Phân tích các thành phần
+1. Status Line
+HTTP/1.1 201 Created
+Gồm:
+HTTP version → HTTP/1.1
+Status code → 201
+Status message → Created
+2. Headers
+Header 1
+Date: Mon, 10 Apr 2025 07:30:00 GMT
+Ý nghĩa:
+
+Thời gian server trả response.
+
+Header 2
+Content-Type: application/json
+Ý nghĩa:
+
+Dữ liệu trả về có định dạng JSON.
+
+Header 3
+Location: /api/sanpham/101
+Ý nghĩa:
+
+Đường dẫn của tài nguyên vừa được tạo.
+
+Ví dụ:
+
+Sản phẩm mới có id = 101
+3. Body
+{"id":101,"ten":"Laptop","gia":15000000,"tonkho":10}
+Ý nghĩa:
+
+Dữ liệu server trả về cho client.
+
+Mã trạng thái 201 Created thuộc nhóm nào?
+201 Created
+
+Thuộc nhóm:
+
+2xx Success
+Ý nghĩa:
+Request xử lý thành công
+Server đã tạo mới tài nguyên thành công
+
+Ví dụ:
+
+Thêm sản phẩm mới
+Tạo user mới

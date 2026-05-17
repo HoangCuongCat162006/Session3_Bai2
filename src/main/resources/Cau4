@@ -1,0 +1,23 @@
+Không tồn tại sản phẩm id = 999
+Sai URL API
+Câu 4: Khi server gặp lỗi xử lý không xác định
+Mã trạng thái:
+500 Internal Server Error
+Thuộc nhóm:
+5xx Server Error
+Ý nghĩa:
+Server gặp lỗi trong quá trình xử lý request
+Lỗi không xác định phía server
+
+Ví dụ:
+
+NullPointerException
+Lỗi database
+Lỗi code backend
+Tổng kết nhanh các nhóm HTTP Status Code
+Nhóm	Ý nghĩa
+1xx	Informational
+2xx	Thành công
+3xx	Chuyển hướng
+4xx	Lỗi phía client
+5xx	Lỗi phía server
